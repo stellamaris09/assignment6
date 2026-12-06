@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mara Taber | Creative Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!--  CSS Hi Isabel :) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <!-- Header and Nav -->
+        <header>
+            <h1>MARA TABER</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Assignment 6: Cycle2 hero slideshow yay it works -->
+        <section class="hero" id="home">
+
+            <div class="cycle-slideshow" data-cycle-fx="fade"
+                 data-cycle-timeout="4500" data-cycle-speed="1000"
+                 data-cycle-prev="#slide-prev" data-cycle-next="#slide-next"
+                 data-cycle-pause-on-hover="true">
+                <img src="images/hero.jpg"
+                 alt="A fortress built into a rocky mountainside, surrounded by mist">
+                <img src="images/matte_painting.jpg"
+                         alt="A blue futuristic city with a tall central spire under pink clouds">
+                <img src="images/art_direction.jpg"
+                         alt="A figure in red stands in a luminous hall with towering green columns">
+            </div>
+            <div class="slide-controls">
+                <button type="button" id="slide-prev">Previous</button>
+                <button type="button" id="slide-pause">Pause</button>
+                <button type="button" id="slide-next">Next</button>
+            </div>
+
+            <div class="hero-text">
+                <h2>Portfolio</h2>
+                <p>Art Direction | Visual Effects | Digital Art</p>
+            </div>
+
+        </section>
+
+        <!-- My Portfolio Section -->
+        <main id="work">
+
+            <h2 class="section-title">Selected Work</h2>
+
+            <p class="intro">
+                Exploring the intersection of art, technology
+                and cinematic storytelling.
+            </p>
+
+            <div class="portfolio">
+
+                <article class="project">
+                    <div class="project-image" tabindex="0">
+                        <img src="images/matte_painting.jpg"
+                         alt="A blue futuristic city with a tall central spire under pink clouds">
+                        <div class="overlay">
+                            <h3>Matte Painting</h3>
+                            <p>Digital Environments &amp; World Building</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-image" tabindex="0">
+                        <img src="images/sculpting_zbrush.jpg"
+                         alt="A gray 3D sculpture of a four-legged creature with horns and jagged armor">
+                        <div class="overlay">
+                            <h3>3D Sculpting</h3>
+                            <p>Character &amp; Creature Design</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-image" tabindex="0">
+                        <img src="images/motiongraphics.jpg"
+                         alt="A close-up of a polished gold form with circular cutouts against a dark background">
+                        <div class="overlay">
+                            <h3>Motion Graphics</h3>
+                            <p>Animation &amp; Visual Storytelling</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-image" tabindex="0">
+                        <img src="images/virtual_production.jpg"
+                         alt="A studio camera faces a large screen showing a sunlit forest">
+                        <div class="overlay">
+                            <h3>Virtual Production</h3>
+                            <p>Real-Time Environments</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-image" tabindex="0">
+                        <img src="images/fashion_photographers.jpg"
+                         alt="A model poses in a textured gray gown with a long train against a dark backdrop">
+                        <div class="overlay">
+                            <h3>Photography</h3>
+                            <p>Editorial &amp; Commercial Imagery</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-image" tabindex="0">
+                        <img src="images/art_direction.jpg"
+                         alt="A figure in red stands in a luminous hall with towering green columns">
+                        <div class="overlay">
+                            <h3>Art Direction</h3>
+                            <p>Concept Development &amp; Visual Design</p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="placeholder-note">
+                Portfolio imagery is temporary placeholder artwork
+                used for this website design project.
+            </p>
+
+        </main>
+
+        <!-- About Me Section -->
+        <section class="about" id="about">
+
+            <h2 class="section-title">About</h2>
+
+            <p>
+                I am a multidisciplinary visual artist with a
+                background in art direction, photography and
+                digital imaging. My interests include visual effects,
+                digital environments, 3D design, motion graphics
+                and virtual production.
+            </p>
+
+            <p>
+                My work explores the relationship between traditional
+                artistic techniques and emerging digital technologies
+                to create compelling visual experiences.
+            </p>
+
+        </section>
+
+        <!-- Contact Info Section -->
+        <section class="contact" id="contact">
+
+            <h2 class="section-title">Contact</h2>
+
+            <p>Available for creative projects and collaborations.</p>
+
+        </section>
+
+        <!-- Footer info -->
+        <footer>
+            <p>&copy; 2026 Mara Taber | Creative Portfolio</p>
+        </footer>
+
+    </div>
+
+    <!-- Assignment 6: slideshow jquery links -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.cycle2/2.1.6/jquery.cycle2.min.js"></script>
+    <script>
+        $(function () {
+            var paused = false;
+            $('#slide-pause').click(function () {
+                paused = !paused;
+                $('.cycle-slideshow').cycle(paused ? 'pause' : 'resume');
+                $(this).text(paused ? 'Play' : 'Pause');
+            });
+        });
+    </script>
+</body>
+
+</html>
